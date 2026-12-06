@@ -1,0 +1,7 @@
+import InducedRamsey
+
+#print axioms InducedRamsey.induced_ramsey_multicolor
+#print axioms InducedRamsey.inducedRamseyNumber_le_multicolor
+#print axioms InducedRamsey.induced_ramsey_two_color
+#print axioms InducedRamsey.inducedRamseyNumber_two_color_le
+#print axioms InducedRamsey.erdos_induced_ramsey_conjecture
